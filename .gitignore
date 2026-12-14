@@ -1,0 +1,22 @@
+# 원본 데이터: 저장소에 올리지 않는다
+데이터/
+
+# 이 프로젝트와 무관한 기존 결과물 (루트에 있는 것만. docs/index.html 은 올린다)
+/1.html
+/2.html
+/index.html
+
+# 비밀값·환경 파일
+.env
+.env.*
+*.key
+*.pem
+
+# 파이썬·편집기·OS 부산물
+__pycache__/
+*.pyc
+.vscode/
+.claude/
+Thumbs.db
+desktop.ini
+~$*
